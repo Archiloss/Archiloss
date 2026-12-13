@@ -1,4 +1,4 @@
-# Qixuan Huang · 黄启轩
+# Alex Huang
 
 [English](#english) · [中文](#中文)
 
